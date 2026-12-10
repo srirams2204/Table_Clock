@@ -1,0 +1,78 @@
+(footprint "Jumper"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.01 1.74 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a06d353a-dcd2-4b4a-9f3d-48e11aa56474")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Jumper"
+		(at -0.01 3.24 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4fe05843-dd1d-4d96-908b-a257d6005236")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fde427b4-8c5c-4909-81c7-b5796b808fec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ae06ede-1960-48b9-add3-1618eeee690f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at -0.01 4.74 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1e3bccfa-36a1-4d71-aad3-f488301dd983")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2fb2beda-1309-4979-948a-2eb494e031b4")
+	)
+	(embedded_fonts no)
+)
