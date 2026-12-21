@@ -16,6 +16,7 @@ I have completed the display module and sent for production and the main mcu boa
 - Upto 3 Alarms
 
 # Block Diagram
+<img width="864" height="1152" alt="Clock_Block_Diagram" src="https://github.com/user-attachments/assets/64d8dc74-8b0b-4dd0-a871-445a2665b9a2" />
 
 # Schematic Diagram
 
