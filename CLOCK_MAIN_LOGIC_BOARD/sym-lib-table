@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "B3F-1000") (type "KiCad") (uri "${KIPRJMOD}/snapMagic_parts/B3F-1000/B3F-1000.kicad_sym") (options "") (descr ""))
+)
