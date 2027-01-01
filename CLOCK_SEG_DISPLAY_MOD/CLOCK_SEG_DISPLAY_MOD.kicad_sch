@@ -4015,7 +4015,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 261.62 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4094,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "300R"
 			(at 170.18 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4379,10 +4379,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "446acbc4-0046-47ad-a36f-ef32c1de2cd0")
+			(uuid "446acbc4-0046-47ad-a36f-ef32c1de2cd1")
 		)
 		(pin "1"
-			(uuid "be93167a-181f-4f50-8d9a-7e2e3b269725")
+			(uuid "be93167a-181f-4f50-8d9a-7e2e3b269726")
 		)
 		(instances
 			(project "CLOCK_SEG_DISPLAY_MOD"
@@ -5050,7 +5050,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "300R"
 			(at 170.18 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5174,40 +5174,40 @@
 			)
 		)
 		(pin "10"
-			(uuid "644feb6f-6da4-46ea-ba55-c78e51c75c78")
+			(uuid "644feb6f-6da4-46ea-ba55-c78e51c75c79")
 		)
 		(pin "5"
-			(uuid "a226019a-3f5f-433e-a473-e5f3d87ed7b5")
+			(uuid "a226019a-3f5f-433e-a473-e5f3d87ed7b6")
 		)
 		(pin "2"
-			(uuid "e74f4cdb-a623-43d4-be6a-c7f947114663")
+			(uuid "e74f4cdb-a623-43d4-be6a-c7f947114664")
 		)
 		(pin "6"
-			(uuid "9fb57232-40ff-4ffe-b064-ef38ce4d75be")
+			(uuid "9fb57232-40ff-4ffe-b064-ef38ce4d75bf")
 		)
 		(pin "1"
-			(uuid "1c604a89-d8f0-4a29-a1e5-7564dd956b6f")
+			(uuid "1c604a89-d8f0-4a29-a1e5-7564dd956b70")
 		)
 		(pin "7"
-			(uuid "dba10d33-4133-41f1-99cd-a7335ce97b70")
+			(uuid "dba10d33-4133-41f1-99cd-a7335ce97b71")
 		)
 		(pin "11"
-			(uuid "ac667f38-2f7c-4514-87c2-3a4dd0fe19b5")
+			(uuid "ac667f38-2f7c-4514-87c2-3a4dd0fe19b6")
 		)
 		(pin "8"
-			(uuid "e89c9e37-4770-4e82-8e88-63ef7812a6fd")
+			(uuid "e89c9e37-4770-4e82-8e88-63ef7812a6fe")
 		)
 		(pin "12"
-			(uuid "00773c7e-b483-4edc-bd0c-14d3ec1f00ae")
+			(uuid "00773c7e-b483-4edc-bd0c-14d3ec1f00af")
 		)
 		(pin "3"
-			(uuid "f090498a-9cda-441b-9c01-4862c6a16817")
+			(uuid "f090498a-9cda-441b-9c01-4862c6a16818")
 		)
 		(pin "4"
-			(uuid "07bb5914-7852-40a2-b44a-2efe0b863bd3")
+			(uuid "07bb5914-7852-40a2-b44a-2efe0b863bd4")
 		)
 		(pin "9"
-			(uuid "a09f599a-e500-4d47-8031-4a7bd7cc127b")
+			(uuid "a09f599a-e500-4d47-8031-4a7bd7cc127c")
 		)
 		(instances
 			(project "CLOCK_SEG_DISPLAY_MOD"
@@ -5286,10 +5286,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "446acbc4-0046-47ad-a36f-ef32c1de2cd0")
+			(uuid "446acbc4-0046-47ad-a36f-ef32c1de2cd2")
 		)
 		(pin "1"
-			(uuid "be93167a-181f-4f50-8d9a-7e2e3b269725")
+			(uuid "be93167a-181f-4f50-8d9a-7e2e3b269727")
 		)
 		(instances
 			(project "CLOCK_SEG_DISPLAY_MOD"
@@ -5411,7 +5411,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "300R"
 			(at 170.18 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5535,40 +5535,40 @@
 			)
 		)
 		(pin "10"
-			(uuid "644feb6f-6da4-46ea-ba55-c78e51c75c78")
+			(uuid "644feb6f-6da4-46ea-ba55-c78e51c75c7a")
 		)
 		(pin "5"
-			(uuid "a226019a-3f5f-433e-a473-e5f3d87ed7b5")
+			(uuid "a226019a-3f5f-433e-a473-e5f3d87ed7b7")
 		)
 		(pin "2"
-			(uuid "e74f4cdb-a623-43d4-be6a-c7f947114663")
+			(uuid "e74f4cdb-a623-43d4-be6a-c7f947114665")
 		)
 		(pin "6"
-			(uuid "9fb57232-40ff-4ffe-b064-ef38ce4d75be")
+			(uuid "9fb57232-40ff-4ffe-b064-ef38ce4d75c0")
 		)
 		(pin "1"
-			(uuid "1c604a89-d8f0-4a29-a1e5-7564dd956b6f")
+			(uuid "1c604a89-d8f0-4a29-a1e5-7564dd956b71")
 		)
 		(pin "7"
-			(uuid "dba10d33-4133-41f1-99cd-a7335ce97b70")
+			(uuid "dba10d33-4133-41f1-99cd-a7335ce97b72")
 		)
 		(pin "11"
-			(uuid "ac667f38-2f7c-4514-87c2-3a4dd0fe19b5")
+			(uuid "ac667f38-2f7c-4514-87c2-3a4dd0fe19b7")
 		)
 		(pin "8"
-			(uuid "e89c9e37-4770-4e82-8e88-63ef7812a6fd")
+			(uuid "e89c9e37-4770-4e82-8e88-63ef7812a6ff")
 		)
 		(pin "12"
-			(uuid "00773c7e-b483-4edc-bd0c-14d3ec1f00ae")
+			(uuid "00773c7e-b483-4edc-bd0c-14d3ec1f00b0")
 		)
 		(pin "3"
-			(uuid "f090498a-9cda-441b-9c01-4862c6a16817")
+			(uuid "f090498a-9cda-441b-9c01-4862c6a16819")
 		)
 		(pin "4"
-			(uuid "07bb5914-7852-40a2-b44a-2efe0b863bd3")
+			(uuid "07bb5914-7852-40a2-b44a-2efe0b863bd5")
 		)
 		(pin "9"
-			(uuid "a09f599a-e500-4d47-8031-4a7bd7cc127b")
+			(uuid "a09f599a-e500-4d47-8031-4a7bd7cc127d")
 		)
 		(instances
 			(project "CLOCK_SEG_DISPLAY_MOD"
@@ -6007,7 +6007,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "300R"
 			(at 170.18 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
